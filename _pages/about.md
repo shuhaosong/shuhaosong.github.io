@@ -7,7 +7,7 @@ native_name: 宋舒昊
 address: 208 Kline Geology Laboratory, 210 Whitney Ave, New Haven, CT 06511
 
 profile:
-  image: about/portrait.jpg # square crop of prof_pic.jpg
+  image: about/portrait.jpg # 3:4 crop of prof_pic_2.jpg
 
 free_oscillations: true # the interactive normal-mode trace under the introduction
 
